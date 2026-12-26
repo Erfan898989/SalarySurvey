@@ -35,3 +35,32 @@ Talk with me if you are having any trouble trying to contribute!
 Itay Nakash: https://www.linkedin.com/in/itay-nakash-9911811b9/
 
 -- future contributors who might join :) --
+## Getting Started
+
+### Requirements
+
+- Python 3
+- Jupyter Notebook
+- pandas
+- matplotlib
+
+### Installation
+
+Install the basic dependencies:
+
+```bash
+pip install notebook pandas matplotlib
+```
+
+### Running the notebook
+
+1. Open a terminal in the project directory.
+2. Start Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+3. Open `data_analyzing.ipynb`.
+4. Update the CSV file path to point to your survey data.
+5. Run the notebook cells in order.
